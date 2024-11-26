@@ -289,6 +289,8 @@ Data must be tied to the investigated event to be considered evidence. To prove 
 
 Metadata is information often embedded within files that provides additional details about them. This data can include the date when the files were created and the software used to create them. Sometimes, this data is visible when looking at the file preferences, but in other cases, it might be embedded inside the file's raw data.
 
+![Metadata in Files](https://github.com/Justin-Boyd/DF/blob/main/Images/Weeks/Week1/Metedata%20in%20Files.png)
+
 ## EXIF
 
 When files are produced by cameras, such as videos or images, there is another specific type of metadata called EXIF. EXIF, which stands for Exchangeable Image File Format, includes additional and more interesting data like the camera model, GPS location, and the exact time a photo was taken.
