@@ -28,6 +28,10 @@ The field has significantly matured from the 201 Os forward with specialized too
 
 DFIR should be viewed as an ongoing effort that takes place before, during, and after an incident. Having a robust incident response plan is crucial for detecting and responding to potential breaches, especially considering that attacks can linger undetected for six months or longer. Once an incident is detected, digital forensics should be applied to uncover insights that can be used to remediate the threat and strengthen the organizational defenses against future attacks.
 
+## Incident Timeline
+
+![Incident Timeline](https://github.com/Justin-Boyd/DF/blob/main/Images/Weeks/Week1/Incident%20Timeline.png)
+
 ## Incident Response vs Digital Forensics
 
 | Aspect | Incident Response (IR) | Digital Forensics (DF) |
